@@ -1,0 +1,19 @@
+{
+  "name": "ob — Maintenance industrielle et nucléaire",
+  "short_name": "ob · maintenance",
+  "description": "Maintenance, automatisation et développement industriel.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09111a",
+  "theme_color": "#09111a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

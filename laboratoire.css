@@ -1,0 +1,164 @@
+/* Exercices des études. Les courbes et les relevés utilisent la palette du film. */
+.casebody .tryCase {
+  margin-block: 24px;
+  padding: clamp(16px, 3vw, 28px);
+  background: #0b1c2b;
+  color: #f8f6f1;
+}
+.casebody .tryCase h3 {
+  color: #f8f6f1;
+  font-size: clamp(23px, 4vw, 34px);
+  line-height: 1.16;
+  margin: 8px 0 12px;
+}
+.casebody .tryCase h4 {
+  font-size: 19px;
+  line-height: 1.3;
+  margin: 24px 0 8px;
+}
+.casebody .tryCase p {
+  margin-block: 8px 15px;
+}
+.tryCase button {
+  min-height: 44px;
+  line-height: 1.3;
+}
+.tryCase button[aria-pressed='true'] {
+  background: #ff8745;
+  color: #071321;
+  border-color: transparent;
+}
+.tryCase .labActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-block: 14px;
+}
+.tryCase .labSplit {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(224px, 100%), 1fr));
+  gap: 12px;
+  margin-block: 16px;
+}
+.tryCase .labReport {
+  display: block;
+}
+.tryCase :is(.labPaper, .labData) {
+  display: block;
+  padding: 14px;
+  border-radius: 4px;
+  margin-block: 12px;
+}
+.tryCase .labSplit :is(.labPaper, .labData) {
+  margin-block: 0;
+}
+.tryCase .labPaper {
+  background: #efede4;
+  color: #182b36;
+}
+.tryCase .labPaper small {
+  color: #803b19;
+}
+.tryCase .labData {
+  border: 1px solid #638297;
+  color: #dbebf5;
+}
+.tryCase .labPaper p,
+.tryCase .labData p {
+  margin-bottom: 0;
+}
+.tryCase mark {
+  background: #ffc694;
+  color: #29231a;
+  border-radius: 3px;
+  padding: 1px 3px;
+}
+.tryCase .labRule {
+  margin: 16px 0;
+  display: grid;
+  gap: 1px;
+  border: 1px solid #557185;
+  border-radius: 4px;
+}
+.tryCase .labRule div {
+  padding: 8px 12px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  border-bottom: 1px solid #557185;
+}
+.tryCase .labRule div:last-child {
+  border-bottom: 0;
+}
+.tryCase .labRule dt {
+  color: #a7d6ee;
+  font-weight: 650;
+}
+.tryCase .labNote {
+  border-top: 1px solid #9fa4a0;
+  padding-top: 9px;
+}
+.tryCase .labEvents li::marker {
+  color: #ff9a61;
+}
+.tryCase .energyPlot {
+  margin-top: 12px;
+}
+.tryCase [hidden] {
+  display: none;
+}
+.caseProof {
+  color: #273f51;
+  border-top: 1px solid #c4cbd0;
+  border-bottom: 1px solid #c4cbd0;
+}
+.caseProof summary {
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 9px 0;
+}
+.caseProof p {
+  margin: 0 0 12px;
+}
+.casebody > .facts {
+  margin-block: 14px 18px;
+  gap: 10px 24px;
+  padding: 10px 0 16px;
+  border-top: 1px solid var(--hair);
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  line-height: 1.35;
+}
+.casebody > .facts dd {
+  overflow-wrap: anywhere;
+}
+.scenarioChooser {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  font-weight: 650;
+  margin: 12px 0 8px;
+}
+.scenarioChooser select {
+  max-width: 100%;
+  color-scheme: dark;
+  color: #f3f8fc;
+  background: #132d41;
+  border: 1px solid #648297;
+  border-radius: 4px;
+  padding: 8px 10px;
+  min-height: 44px;
+  font: inherit;
+  font-size: 16px;
+}
+.console .signals small {
+  display: block;
+  color: #a1c8de;
+  font: 11px/1.35 var(--mono);
+  margin-top: 3px;
+}
+#exerciseTitle:focus-visible {
+  outline: 2px solid #ff995c;
+  outline-offset: 4px;
+}
+
